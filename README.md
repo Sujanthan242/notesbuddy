@@ -56,6 +56,12 @@ flowchart LR
 chunk → store. Ask → embed the question → rank chunks by cosine similarity → send the top
 chunks as context to the answer service → return the answer with source citations.
 
+## Screenshots
+
+| Home | Cited Answer |
+|------|--------------|
+| ![Home](docs/screenshots/home.png) | ![Chat answer with sources](docs/screenshots/chat-answer.png) |
+
 ## How to Run
 
 Backend (API on http://localhost:8081):
