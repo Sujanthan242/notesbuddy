@@ -1,0 +1,9 @@
+Networks notes - TCP vs UDP (NST lecture)
+
+TCP is connection-oriented. It does a three-way handshake, numbers packets,
+waits for acknowledgements and resends lost packets. Order is guaranteed.
+Use TCP when data must arrive complete: web pages, file transfer, email.
+
+UDP is connectionless. No handshake, no acknowledgement, no resending.
+It is faster with less overhead. Use UDP when speed matters more than
+perfection: live video, online games, DNS queries.

@@ -1,0 +1,6 @@
+DSA notes - binary search tree (SWT21032)
+
+A binary search tree is a binary tree where every left child is smaller
+than its parent and every right child is bigger. Searching compares the
+value and goes left or right, so average search is O(log n).
+In-order traversal of a BST gives values in sorted order.

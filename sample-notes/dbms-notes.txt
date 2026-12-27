@@ -1,0 +1,10 @@
+DBMS notes - normalisation (my revision notes)
+
+Normalisation is organising tables so data is not repeated again and again.
+Example: if student name and course name are stored in every marks row, updating
+a course name means updating many rows. Normalisation splits this into separate
+Student, Course and Marks tables linked by keys.
+
+1NF: each cell holds one value, no repeating groups.
+2NF: 1NF + every non-key column depends on the whole primary key.
+3NF: 2NF + no transitive dependency - non-key columns depend only on the key.

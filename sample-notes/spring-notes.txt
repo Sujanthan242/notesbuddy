@@ -1,0 +1,7 @@
+Spring notes - dependency injection (Telusko course)
+
+Dependency injection means Spring creates the objects a class needs and
+gives them to the class, instead of the class creating them with new.
+Example: a JobService needs a JobRepository. With constructor injection,
+Spring passes the repository into the JobService constructor.
+This makes code loose-coupled and easy to test.
